@@ -1,7 +1,7 @@
 ---
 title: "How the Integration of AI In Radio Enables Intelligent Transportation Systems"
 date: "2026-12-01"
-draft: true
+draft: false
 cover:
     # image img/example.jpg
     alt: 'How the Integration of AI In Radio Enables Intelligent Transportation Systems'
