@@ -21,4 +21,4 @@ draft: false
             <p style="margin-top:10px"><a href="https://www.openstreetmap.org/?mlat=43.6625&amp;mlon=-79.3766#map=17/43.6625/-79.3766" target="_blank" rel="noopener">View larger map</a></p>
           </div>
 
-Please fill out this form for **business inquiries**. _For technical support, please contact your Qoherent support representative directly._
+Please fill out this form for **business inquiries**. _For technical support, please visit our [support page](/support/) or contact your Qoherent support representative directly._
