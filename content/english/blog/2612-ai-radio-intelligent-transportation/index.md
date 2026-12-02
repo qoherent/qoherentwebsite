@@ -16,6 +16,8 @@ The growth and development of cities create a continual challenge and pressure t
 
 There are only so many lanes that can be added to a highway, bike lanes that can be created and pedestrian paths that can be built. Managing the complexity and congestion will require advanced coordination and adaptive traffic control. These challenges can be solved with Intelligent Transportation Systems (ITS).
 
+{{< image src="images/intersection.png" caption="" alt="Aerial view of a busy multi-lane intersection with buses and cars" height="" width="" position="center" command="fill" option="q100" class="img-fluid" title="Busy intersection"  webp="false" >}}
+
 Powered by strategically placed sensors, communication systems, and machine learning, ITS captures and processes data transmitted from devices placed along roadways, public spaces, and within moving vehicles. This is possible because of the Internet of Things (IoT), the term for the ongoing global proliferation of devices, such as the cell phone you might be reading these very words on, with 41.1 billion devices expected to be online by 2030.
 
 {{< toc >}}
@@ -41,7 +43,7 @@ Then at the response layer is the front-end of traffic management, where drivers
 * **Direct Vehicle Messages** - In car warnings (EMS approaching, work zone ahead, etc)
 * **Automated Enforcement** - Speed, red light and bus lane cameras that automatically issues tickets for offending drivers
 
-{{< image src="images/intersection.png" caption="" alt="Aerial view of a busy multi-lane intersection with buses and cars" height="" width="" position="center" command="fill" option="q100" class="img-fluid" title="Busy intersection"  webp="false" >}}
+{{< image src="images/How ITS Works_Traffic Management Centers.jpeg" caption="" alt="How ITS works: traffic management centers coordinating signals and messages" height="" width="" position="center" command="fill" option="q100" class="img-fluid" title="Traffic Management Centers"  webp="false" >}}
 
 The result is commuters getting to and from work safely and in faster times, allowing them to be more productive with the extra time gained, whether it be from being able to sleep more after a long day’s work, spending more time with family and children, or avoiding the frustration of gridlock.
 
@@ -77,6 +79,8 @@ This can take the form of Joint Communication and Sensing (JCAS), which uses com
 
 JCAS can then be used to classify things in its environment through the detection and analysis of radio waves, gaining insight directly from signals and not from images, video streams, or other data. AI would instead measure the characteristics of the waves - phase, amplitude and Doppler shifts to create pattern recognition, like foot traffic and vehicle types. AI enables this by learning an object signature and distinct frequency, filtering out noise in dense environments, and predicting motion trajectories.
 
+{{< image src="images/JCAS.png" caption="" alt="Joint Communication and Sensing (JCAS) diagram" height="" width="" position="center" command="fill" option="q100" class="img-fluid" title="JCAS"  webp="false" >}}
+
 ### Spectrum Coordination
 
 A surge in traffic in one location may result in multiple devices communicating at the same time on a limited wireless spectrum. AI, when fed data from the ITS, can coordinate the sharing of spectrum between users with competing requirements. Network configurations can be optimized in real-time based on traffic, resolving potential conflicts and drops in efficiency. By ensuring optimal network operation, an ITS can maximize its impact on enabling efficient and safe coordination between different methods of transportation.
@@ -88,6 +92,8 @@ Increased sensing capabilities creates situational intelligence across a whole n
 For example, there can be an accident on a highway just before rush hour begins. An advanced ITS can coordinate self-driving cars to navigate around it at a minimal loss of speed, at the very least removing the effect of humans reflexively rubbernecking at a crash site. In addition, workers that end their shifts early can be redirected to smaller roads to reduce traffic for others leaving at rush hour, creating a result where everyone gets home in a reasonable time.
 
 Finally, EMS arriving will be aided by the ambulance sending signals through the network as its sirens turn on for cars to move out of the way. In emergency situations, a two minute window can be the difference between life or death.
+
+{{< image src="images/Coordinated Responses.jpeg" caption="" alt="Coordinated emergency response across a connected transportation network" height="" width="" position="center" command="fill" option="q100" class="img-fluid" title="Coordinated Responses"  webp="false" >}}
 
 ## Conclusion
 
