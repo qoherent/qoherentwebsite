@@ -16,7 +16,7 @@ The growth and development of cities create a continual challenge and pressure t
 
 There are only so many lanes that can be added to a highway, bike lanes that can be created and pedestrian paths that can be built. Managing the complexity and congestion will require advanced coordination and adaptive traffic control. These challenges can be solved with Intelligent Transportation Systems (ITS).
 
-{{< image src="images/intersection.png" caption="" alt="Aerial view of a busy multi-lane intersection with buses and cars" height="" width="" position="center" command="fill" option="q100" class="img-fluid" title="Busy intersection"  webp="false" >}}
+{{< image src="images/intersection.jpeg" caption="" alt="Aerial view of a busy multi-lane intersection with buses and cars" height="" width="" position="center" command="fill" option="q100" class="img-fluid" title="Busy intersection"  webp="false" >}}
 
 Powered by strategically placed sensors, communication systems, and machine learning, ITS captures and processes data transmitted from devices placed along roadways, public spaces, and within moving vehicles. This is possible because of the Internet of Things (IoT), the term for the ongoing global proliferation of devices, such as the cell phone you might be reading these very words on, with 41.1 billion devices expected to be online by 2030.
 
