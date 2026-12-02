@@ -158,6 +158,12 @@ weight = 3
 name = "Downloads"
 url = "downloads/"
 
+[[main]]
+parent = "Resources"
+weight = 4
+name = "Support"
+url = "support/"
+
 # ## For larer
 # [[main]]
 # parent = "Resources"
@@ -192,6 +198,11 @@ weight = 1
 name = "Careers"
 weight = 5
 url = "careers/"
+
+[[footer]]
+name = "Support"
+weight = 6
+url = "support/"
 
 [[footer]]
 name = "News"
