@@ -1,7 +1,7 @@
 ---
 title: "Bias in AI – Part I: The Illusion of Objectivity"
 date: "2026-12-16"
-draft: true
+draft: false
 cover:
     # image img/example.jpg
     alt: 'Bias in AI – Part I: The Illusion of Objectivity'
